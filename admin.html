@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#09090b">
+    <title>
+      پنل مدیریت | فرهام بدری
+    </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Estedad:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/admin.css">
+  </head>
+  <body>
+    <main class="wrap">
+      <section id="loginPanel" class="glass login">
+        <a class="back" href="index.html">
+          ← بازگشت به سایت
+        </a>
+        <div class="tag">
+          PRIVATE AREA
+        </div>
+        <h1>
+          ورود به پنل مدیریت
+        </h1>
+        <p class="muted">
+          برای مشاهده پیام‌ها و فایل‌های پیوست ثبت‌شده در همین مرورگر، وارد شو.
+        </p>
+        <form id="loginForm">
+          <div class="field">
+            <label for="username">
+              نام کاربری
+            </label>
+            <input id="username" autocomplete="username" required placeholder="نام کاربری">
+          </div>
+          <div class="field">
+            <label for="password">
+              رمز عبور
+            </label>
+            <input id="password" type="password" autocomplete="current-password" required placeholder="رمز عبور">
+          </div>
+          <button class="btn" id="loginBtn" type="submit" style="width:100%">
+            ورود به پنل
+          </button>
+        </form>
+        <div id="loginStatus" class="status" role="status">
+        </div>
+      </section>
+      <section id="dashboard" class="hidden">
+        <div class="top">
+          <div>
+            <div class="tag">
+              FARHAM / CONTROL CENTER
+            </div>
+            <h1>
+              پنل مدیریت درخواست‌ها
+            </h1>
+            <div class="stats" id="ticketCount">
+            </div>
+          </div>
+          <div class="actions">
+            <a class="back" href="index.html">
+              مشاهده سایت
+            </a>
+            <button class="btn secondary" id="logoutBtn">
+              خروج
+            </button>
+          </div>
+        </div>
+        <div class="glass empty" id="tickets">
+          <strong>
+            صندوق پیام‌ها
+          </strong>
+          <br>
+          <br>
+          فعلاً پیامی ثبت نشده است.
+        </div>
+      </section>
+    </main>
+    <script src="assets/js/admin.js" defer>
+    </script>
+  </body>
+</html>
